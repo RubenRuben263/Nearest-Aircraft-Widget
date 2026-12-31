@@ -8,3 +8,11 @@ ureq = { version = "3", features = ["json"] }
 serde_json = "1"
 windows = { version = "0.61", features = ["Devices_Geolocation"] }
 serde = "1.0.230"
+macroquad = "0.4.16"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_Graphics_Gdi",
+] }
